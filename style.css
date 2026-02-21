@@ -1,0 +1,372 @@
+/* ---------- RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---------- GLOBAL ---------- */
+body {
+  font-family: "Poppins", sans-serif;
+   background-color: #221b4e;
+  color: #e4e4e4;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+}
+
+/* ---------- HEADER ---------- */
+header {
+  background: #2b2542;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  border-radius: 50%;
+}
+
+.word {
+  color: #c9bffb;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.right ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.right ul li a {
+  color: #e4e4e4;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.right ul li a:hover {
+  color: #7ee6d1;
+}
+
+/* ---------- HERO SECTION ---------- */
+.firstsection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 75vh;
+  text-align: center;
+  background: linear-gradient(160deg, #1e1b2e 60%, #2c2b40 100%);
+  padding: 50px 20px;
+}
+
+.leftsection {
+  font-size: 1.5rem;
+}
+
+.purple {
+  color: #b195ff;
+  font-weight: bold;
+}
+
+#element {
+  display: block;
+  margin-top: 10px;
+  font-size: 1.5rem;
+  color: #7ee6d1;
+}
+
+/* ---------- EDUCATION SECTION ---------- */
+.education-section {
+  background: #27233d;
+  padding: 60px 20px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #b195ff;
+  margin-bottom: 40px;
+}
+
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding-left: 30px;
+  border-left: 3px solid #b195ff;
+}
+
+.edu-item {
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.dot {
+  position: absolute;
+  left: -11px;
+  top: 7px;
+  width: 18px;
+  height: 18px;
+  background: #7ee6d1;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #7ee6d1;
+}
+
+.edu-card {
+  background: #332f4a;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+
+.edu-card:hover {
+  transform: translateY(-5px);
+}
+
+.edu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.degree {
+  color: #e4e4e4;
+}
+
+.year {
+  color: #9d9d9d;
+  font-size: 0.9rem;
+}
+
+.institution {
+  margin: 10px 0;
+  color: #d0d0d0;
+  font-weight: 500;
+}
+
+.notes {
+  color: #bcbcbc;
+  font-size: 0.95rem;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.cv-btn {
+  background: linear-gradient(90deg, #7ee6d1, #4bb3a3);
+  color: #1e1b2e;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.cv-btn:hover {
+  transform: scale(1.05);
+}
+
+/* ---------- EXPERIENCE SECTION ---------- */
+.exp-section {
+  background: #201d31;
+  padding: 60px 20px;
+}
+
+.textgrey {
+  text-align: center;
+  color: #9d9d9d;
+  font-size: 0.95rem;
+}
+
+.exp-grid {
+  max-width: 1100px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.exp-card {
+  background: #332f4a;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s;
+}
+
+.exp-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+}
+
+.exp-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  object-fit: cover;
+}
+
+.role {
+  color: #b195ff;
+  font-size: 1.2rem;
+}
+
+.company {
+  color: #7ee6d1;
+  font-weight: 500;
+}
+
+.notes {
+  font-size: 0.95rem;
+  color: #d0d0d0;
+  margin-top: 10px;
+}
+
+/* ===== MODERN PORTFOLIO FOOTER ===== */
+
+.clean-footer {
+    background: linear-gradient(135deg, #0f172a, #1e1b4b);
+    color: #e2e8f0;
+    padding: 60px 20px 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-brand h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    background: linear-gradient(90deg, #818cf8, #c084fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.footer-brand p {
+    max-width: 350px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #cbd5e1;
+}
+
+/* Links */
+.footer-links a {
+    text-decoration: none;
+    color: #cbd5e1;
+    margin-left: 25px;
+    font-size: 15px;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.footer-links a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background: linear-gradient(90deg, #6366f1, #a855f7);
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+.footer-links a:hover::after {
+    width: 100%;
+}
+
+/* Bottom Line */
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links a {
+        margin: 0 12px;
+    }
+}
+
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .right ul {
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+  }
+
+  .word {
+    font-size: 1rem;
+  }
+
+  .edu-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title {
+    font-size: 1.5rem;
+  }
+  .edu-card, .exp-card {
+    padding: 18px;
+  }
+}
